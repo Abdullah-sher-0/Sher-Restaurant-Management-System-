@@ -1,0 +1,300 @@
+------ NEW ORDER ------
+Table: 4
+chicken biryani x 5 = Rs 320
+Subtotal: Rs 1600
+Tax: Rs 160.0
+Total: Rs 1760.0
+------------------------
+
+------ NEW ORDER ------
+Table: 9
+chicken biryani x 4 = Rs 320
+Subtotal: Rs 1280
+Tax: Rs 128.0
+Total: Rs 1408.0
+------------------------
+
+------ NEW ORDER ------
+Table: 2
+chicken x 1 = Rs 320.0
+Subtotal: Rs 320.0
+Tax: Rs 32.0
+Total: Rs 352.0
+------------------------
+
+------ NEW ORDER ------
+Table: 2
+chicken x 1 = Rs 320.0
+Subtotal: Rs 320.0
+Tax: Rs 32.0
+Total: Rs 352.0
+------------------------
+
+------ NEW ORDER ------
+Table: 8
+chicken biryani x 5 = Rs 320
+Gajar Ka Halwa x 5 = Rs 160
+Subtotal: Rs 2400
+Tax: Rs 240.0
+Total: Rs 2640.0
+------------------------
+
+------ NEW ORDER ------
+Table: 4
+Chapli Kabab x 9 = Rs 180
+Subtotal: Rs 1620
+Tax: Rs 162.0
+Total: Rs 1782.0
+------------------------
+
+------ NEW ORDER ------
+Table: 4
+Chapli Kabab x 9 = Rs 180
+Lassi (sweet) x 7 = Rs 80
+Subtotal: Rs 2180
+Tax: Rs 218.0
+Total: Rs 2398.0
+------------------------
+
+------ NEW ORDER ------
+Table: 7
+custard x 9 = Rs 200
+Subtotal: Rs 1800
+Tax: Rs 180.0
+Total: Rs 1980.0
+------------------------
+
+------ NEW ORDER ------
+Table: 5
+naan tikki x 2 = Rs 60.0
+Subtotal: Rs 120.0
+Tax: Rs 12.0
+Total: Rs 132.0
+------------------------
+
+------ NEW ORDER ------
+Table: 5
+naan tikki x 2 = Rs 60.0
+Chapli Kabab x 3 = Rs 180
+Haleem x 1 = Rs 200
+Subtotal: Rs 860.0
+Tax: Rs 86.0
+Total: Rs 946.0
+------------------------
+
+------ NEW ORDER ------
+Table: 3
+Haleem x 4 = Rs 200
+Subtotal: Rs 800
+Tax: Rs 640.0
+Total: Rs 1440.0
+------------------------
+
+------ NEW ORDER ------
+Table: 6
+Chapli Kabab x 9 = Rs 180
+Haleem x 5 = Rs 200
+Subtotal: Rs 2620
+Tax: Rs 262.0
+Total: Rs 2882.0
+------------------------
+
+------ NEW ORDER ------
+Table: 7
+Chapli Kabab x 5 = Rs 180
+Subtotal: Rs 900
+Tax: Rs 90.0
+Total: Rs 990.0
+------------------------
+
+------ NEW ORDER ------
+Table: 3
+Chicken Biryani x 2 = Rs 320
+Subtotal: Rs 640
+Tax: Rs 64.0
+Total: Rs 704.0
+------------------------
+
+------ NEW ORDER ------
+Table: 9
+Platter x 5 = Rs 300
+Subtotal: Rs 1500
+Tax: Rs 150.0
+Total: Rs 1650.0
+------------------------
+
+------ NEW ORDER ------
+Table: 9
+Chapli Kabab x 77 = Rs 180
+Subtotal: Rs 13860
+Tax: Rs 1386.0
+Total: Rs 15246.0
+------------------------
+
+------ NEW ORDER ------
+Table: 9
+Chapli Kabab x 7 = Rs 180
+Subtotal: Rs 1260
+Tax: Rs 126.0
+Total: Rs 1386.0
+------------------------
+
+------ NEW ORDER ------
+Table: 9
+Gajar Ka Halwa x 7 = Rs 160
+Subtotal: Rs 1120
+Tax: Rs 112.0
+Total: Rs 1232.0
+------------------------
+
+Table: 4
+Items:
+  Chapli Kabab x 5 = Rs 180
+Subtotal: 720
+Tax: 72.0
+Total: 792.0
+----------------------------------------
+Table: 4
+Items:
+  Chicken Biryani x 9 = Rs 320
+Subtotal: 2880
+Tax: 288.0
+Total: 3168.0
+----------------------------------------
+Table: 3
+Items:
+  Lassi x 3 = Rs 80
+Subtotal: 240
+Tax: 24.0
+Total: 264.0
+----------------------------------------
+Table: 5
+Items:
+  chicken biryani x 3 = Rs 320
+Subtotal: 960
+Tax: 96.0
+Total: 1056.0
+----------------------------------------
+Table: 8
+Items:
+  chicken biryani x 9 = Rs 320
+  pizza x 8 = Rs 1500.0
+  Gajar Ka Halwa x 3 = Rs 144.0
+Subtotal: 15312.0
+Tax: 1531.2
+Total: 16843.2
+----------------------------------------
+Table: 3
+Items:
+  Machorian x 9 = Rs 550.0
+  Beef Karahi x 2 = Rs 450
+Subtotal: 5850.0
+Tax: 585.0
+Total: 6435.0
+----------------------------------------
+Table: 3
+Items:
+  Custard x 6 = Rs 180.0
+Subtotal: 1080.0
+Tax: 108.0
+Total: 1188.0
+----------------------------------------
+Table: 3
+Items:
+  Gajar ka Halwa x 10 = Rs 144.0
+Subtotal: 1440.0
+Tax: 144.0
+Total: 1584.0
+----------------------------------------
+Table: 3
+Items:
+  Gajar ka Halwa x 1 = Rs 129.6
+Subtotal: 129.6
+Tax: 12.96
+Total: 142.56
+----------------------------------------
+Table: 3
+Items:
+  Three Milk Cake x 3 = Rs 2025.0
+Subtotal: 6075.0
+Tax: 607.5
+Total: 6682.5
+----------------------------------------
+Table: 3
+Items:
+  Chapli Kabab x 7 = Rs 180
+Subtotal: 1080
+Tax: 108.0
+Total: 1188.0
+----------------------------------------
+Table: 3
+Items:
+  Gajar Ka Halwa x 3 = Rs 160
+Subtotal: 480
+Tax: 48.0
+Total: 528.0
+----------------------------------------
+Table: 5
+Items:
+  Gajar Ka Halwa x 5 = Rs 144.0
+Subtotal: 720.0
+Tax: 72.0
+Total: 792.0
+----------------------------------------
+Table: 5
+Items:
+  Gajar Ka Halwa x 5 = Rs 144.0
+Subtotal: 720.0
+Tax: 72.0
+Total: 792.0
+----------------------------------------
+Table: 1
+Items:
+  apple x 2 = Rs 180.0
+Subtotal: 360.0
+Tax: 36.0
+Total: 396.0
+----------------------------------------
+Table: 2
+Items:
+  Gajar Ka Halwa x 8 = Rs 160
+Subtotal: 1280
+Tax: 128.0
+Total: 1408.0
+----------------------------------------
+Table: 2
+Items:
+  Gajar Ka Halwa x 8 = Rs 160
+Subtotal: 1280
+Tax: 128.0
+Total: 1408.0
+----------------------------------------
+Table: 2
+Items:
+  gajar ka halwa x 1 = Rs 160
+Subtotal: 160
+Tax: 16.0
+Total: 176.0
+----------------------------------------
+Table: 12
+Items:
+  Gajar ka Halwa x 2 = Rs 160
+Subtotal: 320
+Tax: 32.0
+Total: 352.0
+----------------------------------------
+Table: 9
+Items:
+  Chicken BiryaNi x 10 = Rs 320
+  NiHaRi x 3 = Rs 350
+Subtotal: 4250
+Tax: 425.0
+Total: 4675.0
+----------------------------------------
+Table: 2
+Items:
+  Gajar Ka Halwa x 3 = Rs 144.0
+Subtotal: 432.0
+Tax: 43.2
+Total: 475.2
+----------------------------------------
